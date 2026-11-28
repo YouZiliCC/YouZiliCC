@@ -11,7 +11,7 @@
 - 🚀 Member of the **PKU Supercomputing Team (PKUSC · 未名超算队)**.
 - 🔬 Interested in **high-performance computing**, **parallel programming**, and **big-data systems**.
 - 🌱 Currently learning: *Everything*
-- 📫 How to reach me: **y2609984873@gmail.com**
+- 📫 How to reach me: **zenoyou06@gmail.com**
 - ⚡ Fun fact: *🏍️Motobike, 🎻Violin*
 
 ------
